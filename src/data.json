@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "Butter Chicken",
+    "description": "Tender chicken pieces in rich tomato and cream sauce with aromatic spices.",
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "बटर चिकन",
+    "nameBn": "বাটার চিকেন"
+  },
+  {
+    "id": 2,
+    "name": "Paneer Tikka Masala",
+    "description": "Grilled paneer cubes in creamy tomato sauce with bell peppers and onions.",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "पनीर टिक्का मसाला",
+    "nameBn": "পনির টিক্কা মাসালা"
+  },
+  {
+    "id": 3,
+    "name": "Chicken Biryani",
+    "description": "Fragrant basmati rice cooked with tender chicken, aromatic spices, and saffron.",
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "RICE",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "चिकन बिरयानी",
+    "nameBn": "চিকেন বিরিয়ানি"
+  },
+  {
+    "id": 4,
+    "name": "Dal Makhani",
+    "description": "Creamy black lentils slow-cooked with butter, cream, and aromatic spices.",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "दाल मखनी",
+    "nameBn": "ডাল মাখনি"
+  },
+  {
+    "id": 5,
+    "name": "Tandoori Chicken",
+    "description": "Marinated chicken cooked in clay oven with yogurt and spices.",
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "GRILLED",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "तंदूरी चिकन",
+    "nameBn": "তন্দুরি চিকেন"
+  },
+  {
+    "id": 6,
+    "name": "Samosas",
+    "description": "Crispy fried pastries filled with spiced potatoes and peas.",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SNACK",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "समोसे",
+    "nameBn": "সমোসা"
+  },
+  {
+    "id": 7,
+    "name": "Chicken Tikka",
+    "description": "Succulent chicken pieces marinated in yogurt and spices, grilled to perfection.",
+    "mealType": "STARTER",
+    "type": "NON_VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "GRILLED",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "चिकन टिक्का",
+    "nameBn": "চিকেন টিক্কা"
+  },
+  {
+    "id": 8,
+    "name": "Gulab Jamun",
+    "description": "Soft milk dumplings soaked in rose-flavored sugar syrup.",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SWEET",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "गुलाब जामुन",
+    "nameBn": "গুলাব জামুন"
+  },
+  {
+    "id": 9,
+    "name": "Ras Malai",
+    "description": "Soft cottage cheese dumplings in sweetened milk with cardamom and saffron.",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SWEET",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "रस मलाई",
+    "nameBn": "রস মালাই"
+  },
+  {
+    "id": 10,
+    "name": "Naan Bread",
+    "description": "Soft leavened bread baked in clay oven, perfect with curries.",
+    "mealType": "SIDES",
+    "type": "VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "BREAD",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "नान ब्रेड",
+    "nameBn": "নান ব্রেড"
+  },
+  {
+    "id": 11,
+    "name": "Raita",
+    "description": "Cooling yogurt dip with cucumber, mint, and spices.",
+    "mealType": "SIDES",
+    "type": "VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "DIP",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "रायता",
+    "nameBn": "রায়তা"
+  },
+  {
+    "id": 12,
+    "name": "Mutton Curry",
+    "description": "Tender mutton pieces cooked in rich onion-tomato gravy with aromatic spices.",
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "मटन करी",
+    "nameBn": "মাটন কারি"
+  },
+  {
+    "id": 13,
+    "name": "Palak Paneer",
+    "description": "Fresh cottage cheese cubes in creamy spinach gravy with aromatic spices.",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "categoryId": 1,
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400",
+    "category": {
+      "id": 1,
+      "name": "North Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "पालक पनीर",
+    "nameBn": "পালক পনির"
+  },
+  {
+    "id": 14,
+    "name": "Fish Curry",
+    "description": "Fresh fish cooked in coconut milk with curry leaves and spices.",
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "categoryId": 2,
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400",
+    "category": {
+      "id": 2,
+      "name": "South Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CURRY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "फिश करी",
+    "nameBn": "ফিশ কারি"
+  },
+  {
+    "id": 15,
+    "name": "Dosa",
+    "description": "Crispy fermented crepe made from rice and lentil batter.",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "categoryId": 2,
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400",
+    "category": {
+      "id": 2,
+      "name": "South Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CREPE",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "डोसा",
+    "nameBn": "ডোসা"
+  },
+  {
+    "id": 16,
+    "name": "Idli",
+    "description": "Soft steamed rice cakes served with sambar and coconut chutney.",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "categoryId": 2,
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400",
+    "category": {
+      "id": 2,
+      "name": "South Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "STEAMED",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "इडली",
+    "nameBn": "ইডলি"
+  },
+  {
+    "id": 17,
+    "name": "Sambar",
+    "description": "Lentil-based vegetable stew with tamarind and aromatic spices.",
+    "mealType": "SIDES",
+    "type": "VEG",
+    "categoryId": 2,
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400",
+    "category": {
+      "id": 2,
+      "name": "South Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "STEW",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "सांभर",
+    "nameBn": "সাম্বর"
+  },
+  {
+    "id": 18,
+    "name": "Coconut Chutney",
+    "description": "Fresh coconut ground with green chilies, ginger, and curry leaves.",
+    "mealType": "SIDES",
+    "type": "VEG",
+    "categoryId": 2,
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400",
+    "category": {
+      "id": 2,
+      "name": "South Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "CHUTNEY",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "नारियल चटनी",
+    "nameBn": "নারকেল চাটনি"
+  },
+  {
+    "id": 19,
+    "name": "Payasam",
+    "description": "Traditional rice pudding with milk, sugar, and cardamom.",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "categoryId": 2,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400",
+    "category": {
+      "id": 2,
+      "name": "South Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "SWEET",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "पायसम",
+    "nameBn": "পায়সাম"
+  },
+  {
+    "id": 20,
+    "name": "Vada",
+    "description": "Crispy fried lentil fritters, perfect with sambar and chutney.",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "categoryId": 2,
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400",
+    "category": {
+      "id": 2,
+      "name": "South Indian",
+      "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png",
+      "isRecommendedForMealSuggestion": true
+    },
+    "dishType": "FRITTER",
+    "forChefit": true,
+    "forParty": true,
+    "nameHi": "वड़ा",
+    "nameBn": "বড়া"
+  }
+]

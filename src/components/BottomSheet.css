@@ -1,0 +1,347 @@
+.bottom-sheet-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.bottom-sheet {
+  background: white;
+  border-radius: 20px 20px 0 0;
+  width: 100%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.bottom-sheet-header {
+  padding: 20px;
+  border-bottom: 1px solid #e9ecef;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.close-btn:hover {
+  background-color: #f8f9fa;
+}
+
+.bottom-sheet-content {
+  padding: 20px;
+}
+
+.dish-image-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.dish-image-section .dish-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.dish-image-section .dish-placeholder {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.dish-image-section .dish-emoji {
+  font-size: 80px;
+}
+
+.dish-details {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dish-details .dish-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dish-details .veg-indicator {
+  font-size: 20px;
+}
+
+.dish-category {
+  font-size: 16px;
+  color: #ff6b35;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.dish-details .dish-description {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.dish-meta {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.dish-type,
+.dish-veg-status {
+  background: #f8f9fa;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.cart-controls {
+  border-top: 1px solid #e9ecef;
+  padding-top: 20px;
+}
+
+.price-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.price-label {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.price-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ff6b35;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.quantity-btn {
+  background: #ff6b35;
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.quantity-btn:hover {
+  background: #e55a2b;
+}
+
+.quantity {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  min-width: 30px;
+  text-align: center;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: #e55a2b;
+}
+
+@media (max-width: 768px) {
+  .bottom-sheet {
+    max-height: 85vh;
+  }
+  
+  .bottom-sheet-content {
+    padding: 15px;
+  }
+  
+  .dish-image-section .dish-image,
+  .dish-image-section .dish-placeholder {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .dish-image-section .dish-emoji {
+    font-size: 60px;
+  }
+  
+  .dish-details .dish-name {
+    font-size: 20px;
+  }
+  
+  .dish-details .veg-indicator {
+    font-size: 18px;
+  }
+  
+  .dish-category {
+    font-size: 14px;
+  }
+  
+  .dish-details .dish-description {
+    font-size: 14px;
+  }
+  
+  .price-value {
+    font-size: 20px;
+  }
+  
+  .quantity-btn {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .quantity {
+    font-size: 18px;
+  }
+  
+  .add-to-cart-btn {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bottom-sheet {
+    max-height: 90vh;
+  }
+  
+  .bottom-sheet-header {
+    padding: 15px;
+  }
+  
+  .bottom-sheet-content {
+    padding: 12px;
+  }
+  
+  .dish-image-section .dish-image,
+  .dish-image-section .dish-placeholder {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .dish-image-section .dish-emoji {
+    font-size: 50px;
+  }
+  
+  .dish-details .dish-name {
+    font-size: 18px;
+  }
+  
+  .dish-details .veg-indicator {
+    font-size: 16px;
+  }
+  
+  .dish-category {
+    font-size: 13px;
+  }
+  
+  .dish-details .dish-description {
+    font-size: 13px;
+  }
+  
+  .dish-meta {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .dish-type,
+  .dish-veg-status {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+  
+  .price-section {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .price-label {
+    font-size: 16px;
+  }
+  
+  .price-value {
+    font-size: 18px;
+  }
+  
+  .quantity-controls {
+    gap: 15px;
+  }
+  
+  .quantity-btn {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .quantity {
+    font-size: 16px;
+  }
+  
+  .add-to-cart-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
